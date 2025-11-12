@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>StarJack.io | by SideQuest</title>
+    <meta name="Description" content="Play StarJack.io - Tactical space strategy domination game!">
+    <meta name="Keywords" content="Play, Free, Online, Multiplayer, Games, IO, StarJack, Space, Star, War, Strategy, Domination">
+    <link rel="stylesheet" href="./static/versions/0.23/TemplateData/style.css">
+    <link rel="shortcut icon" href="./static/versions/0.23/TemplateData/favicon.ico" />
+    <link href="https://fonts.googleapis.com/css?family=Orbitron:400,700" rel="stylesheet">
+    <script src="./static/versions/0.23/js/config.js"></script>
+    <script src="./static/versions/0.23/js/jquery.min.js"></script>
+    <script src="./static/versions/0.23/js/UnityProgress.js"></script>
+    <script src="./static/versions/0.23/js/google-analytics.js"></script>
+    <script src="./static/versions/0.23/js/game.js"></script>
+    <script src="./static/versions/0.23/framejack/js/ads.js"></script>
+    <script src="./static/versions/0.23/framejack/js/kongregate.js"></script>
+    <script src="./static/versions/0.23/framejack/js/armorGames.js"></script>
+    <script>
+      function hello() {
+        var data = {
+          source: 'page',
+          version: 1,
+          data: {
+            event: 'load',
+            game: 'starjack',
+            version: 1,
+            userAgent: navigator.userAgent
+          }
+        };
+        var xhr = new XMLHttpRequest();
+        xhr.open('POST', 'https://l.freegames.io/log');
+        xhr.setRequestHeader('Content-Type', 'application/json; charset=UTF-8');
+        xhr.send(JSON.stringify(data));
+        xhr.onloadend = function () {};
+      }
+      window.onload = hello;
+    </script>
+    <script src="./static/versions/0.23/Build/UnityLoader.js"></script>
+    <script>
+      var gameInstance =
+        window.gameEnabled !== false
+          ? UnityLoader.instantiate(
+              'gameContainer',
+              './static/versions/0.23/Build/build.json',
+              { onProgress: UnityProgress }
+            )
+          : null;
+    </script>
+    <link rel="manifest" href="./static/versions/0.23/manifest.json" />
+    <script src="https://cdn.onesignal.com/sdks/OneSignalSDK.js" async=""></script>
+    <script>
+      var OneSignal = window.OneSignal || [];
+      OneSignal.push(function () {
+        OneSignal.init({
+          appId: 'ab96ab8c-24b7-4dca-bf04-ed4e55732085'
+        });
+      });
+    </script>
+  </head>
+  <body class="template">
+    <p style="display:none;">Play StarJack.io</p>
+    <div class="template-wrap clear" id="game-wrapper">
+      <div id="gameContainer" style="width: 1024px; height: 576px"></div>
+    </div>
+    <div id="progress-bar">
+      <div class="bar"></div>
+    </div>
+    <div id="decompressing"></div>
+    <div id="footer">
+      <ul class="smalllink socialbuttons" style="padding-top: 32px;">
+        <li class="footlink">
+          <a href="https://starjack.io" title="StarJack.io"
+            ><div class="social starjack"></div
+          ></a>
+        </li>
+        <li class="footlink">
+          <a href="https://discord.gg/MtRrzGR" target="_blank" title="Discord"
+            ><div class="social discord"></div
+          ></a>
+        </li>
+        <li class="footlink">
+          <a
+            href="https://www.facebook.com/SideQuestSoftware/"
+            target="_blank"
+            title="Facebook"
+            ><div class="social facebook"></div
+          ></a>
+        </li>
+        <li class="footlink">
+          <a
+            href="https://www.reddit.com/r/SideQuestSoftware/"
+            target="_blank"
+            title="Reddit"
+            ><div class="social reddit"></div
+          ></a>
+        </li>
+        <li class="footlink">
+          <a href="https://twitter.com/SideQuestNZ" target="_blank" title="Twitter"
+            ><div class="social twitter"></div
+          ></a>
+        </li>
+        <li class="footlink">
+          <a
+            href="https://www.youtube.com/channel/UCcAWu47q2ynfnXZRscY9Sqg/"
+            target="_blank"
+            title="Youtube"
+            ><div class="social youtube"></div
+          ></a>
+        </li>
+      </ul>
+      <ul class="smalllink">
+        <li class="footlink">
+          <span
+            >Copyright &copy;
+            <a href="https://sideque.st" target="_blank" title="SideQuest"
+              ><div id="sidequest-logo"></div></a
+            >
+            Software Ltd. New Zealand.</span
+          >
+        </li>
+      </ul>
+      <ul class="smalllink">
+        <li class="footlink">
+          <span class="legal"
+            ><a href="https://sideque.st/partners.html" target="_blank" title="Partners"
+              >Partners</a
+            ></span
+          >
+        </li>
+        <li class="footlink">
+          <span class="legal"
+            ><a href="https://sideque.st/support.html" target="_blank" title="Support"
+              >Support</a
+            ></span
+          >
+        </li>
+        <li class="footlink">
+          <span class="legal"
+            ><a href="https://sideque.st/privacy.html" target="_blank" title="Privacy"
+              >Privacy</a
+            ></span
+          >
+        </li>
+        <li class="footlink">
+          <span class="legal"
+            ><a href="https://sideque.st/terms.html" target="_blank" title="Terms"
+              >Terms</a
+            ></span
+          >
+        </li>
+        <li class="footlink">
+          <span class="legal"
+            ><a href="http://iogames.space" target="_blank" title="IOGames.Space"
+              >More IO Games</a
+            ></span
+          >
+        </li>
+      </ul>
+      <ul class="smalllink">
+        <li class="footlink iogames">
+          <span class="legal"
+            ><a
+              href="https://drive.google.com/open?id=1-Sgtez0Q0BeM3SZIlikPYMaOcICFEOSD"
+              target="_blank"
+              title="Assets"
+              >Game Art Assets</a
+            ></span
+          >
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>
