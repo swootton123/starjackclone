@@ -1,7 +1,12 @@
 {
-  "name": "starjack-ws",
+  "name": "starjack-clone",
   "type": "module",
   "version": "1.0.0",
-  "dependencies": { "ws": "^8.18.0" },
-  "scripts": { "start": "node server.js" }
+  "dependencies": {
+    "express": "^4.21.1",
+    "ws": "^8.18.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
 }
